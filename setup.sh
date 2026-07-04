@@ -629,7 +629,8 @@ XBIND
 do_install() {
     check_root
     detect_pm
-    install_dependencies
+
+    echo "Skipping dependency installation on Bazzite"
 
     info "$(msg installing_app)"
 
